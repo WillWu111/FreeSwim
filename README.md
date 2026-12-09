@@ -4,18 +4,18 @@
 </h1>
 
 <p align="center">
-  <strong><a href="https://willwu111.github.io/">Yunfeng Wu</a></strong><sup>1,2,*</sup>&nbsp;&nbsp;
-  <strong><a href="https://orcid.org/0009-0008-4585-4735">Jiayi Song</a></strong><sup>1,3,*</sup>&nbsp;&nbsp;
-  <strong><a href="https://github.com/Yuanshi9815">Zhenxiong Tan</a></strong><sup>4</sup>&nbsp;&nbsp;
-  <strong><a href="https://scholar.google.com/citations?user=65re5lMAAAAJ">Zihao He</a></strong><sup>1</sup>&nbsp;&nbsp;
-  <strong><a href="https://huage001.github.io/">Songhua Liu</a></strong><sup>1,†</sup>
+  <strong>Yunfeng Wu</strong><sup>1,2,*</sup>&nbsp;&nbsp;
+  <strong>Jiayi Song</strong><sup>1,3,*</sup>&nbsp;&nbsp;
+  <strong>Zhenxiong Tan</strong><sup>4</sup>&nbsp;&nbsp;
+  <strong>Zihao He</strong><sup>1</sup>&nbsp;&nbsp;
+  <strong>Songhua Liu</strong><sup>1,†</sup>
 </p>
 
 <p align="center">
-  <sup>1</sup> School of Artificial Intelligence, <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a><br>
-  <sup>2</sup> <a href="https://www.xjtlu.edu.cn/en/">Xi’an Jiaotong-Liverpool University</a><br>
-  <sup>3</sup> <a href="https://en.xjtu.edu.cn/">Xi’an Jiaotong University</a><br>
-  <sup>4</sup> <a href="https://nus.edu.sg/">National University of Singapore</a>
+  <sup>1</sup> School of Artificial Intelligence, Shanghai Jiao Tong University<br>
+  <sup>2</sup> Xi’an Jiaotong-Liverpool University<br>
+  <sup>3</sup> Xi’an Jiaotong University<br>
+  <sup>4</sup> National University of Singapore
 </p>
 
 <p align="center">

@@ -1,6 +1,33 @@
-# **FreeSwim: Revisiting Sliding-Window Attention Mechanisms for Training-Free Ultra-High-Resolution Video Generation** 🎥✨
+<h1 align="center">
+  FreeSwim: Revisiting Sliding-Window Attention Mechanisms for<br>
+  Training-Free Ultra-High-Resolution Video Generation
+</h1>
 
-[![arXiv](https://img.shields.io/badge/arXiv-2511.14712-b31b1b.svg)](https://arxiv.org/abs/2511.14712)
+<p align="center">
+  <strong><a href="https://willwu111.github.io/">Yunfeng Wu</a></strong><sup>1,2,*</sup>&nbsp;&nbsp;
+  <strong><a href="https://orcid.org/0009-0008-4585-4735">Jiayi Song</a></strong><sup>1,3,*</sup>&nbsp;&nbsp;
+  <strong><a href="https://github.com/Yuanshi9815">Zhenxiong Tan</a></strong><sup>4</sup>&nbsp;&nbsp;
+  <strong><a href="https://scholar.google.com/citations?user=65re5lMAAAAJ">Zihao He</a></strong><sup>1</sup>&nbsp;&nbsp;
+  <strong><a href="https://huage001.github.io/">Songhua Liu</a></strong><sup>1,†</sup>
+</p>
+
+<p align="center">
+  <sup>1</sup> School of Artificial Intelligence, <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a><br>
+  <sup>2</sup> <a href="https://www.xjtlu.edu.cn/en/">Xi’an Jiaotong-Liverpool University</a><br>
+  <sup>3</sup> <a href="https://en.xjtu.edu.cn/">Xi’an Jiaotong University</a><br>
+  <sup>4</sup> <a href="https://nus.edu.sg/">National University of Singapore</a>
+</p>
+
+<p align="center">
+  <sup>*</sup> Equal contribution &nbsp;·&nbsp;
+  <sup>†</sup> Corresponding author (<a href="mailto:liusonghua@sjtu.edu.cn">liusonghua@sjtu.edu.cn</a>)
+</p>
+
+<p align="center">
+  <a href="https://willwu111.github.io/FreeSwim/"><img src="https://img.shields.io/badge/Project%20Page-2563eb" alt="Project Page"></a>
+  <a href="https://arxiv.org/abs/2511.14712"><img src="https://img.shields.io/badge/arXiv-2511.14712-b31b1b?logo=arxiv&amp;logoColor=white" alt="arXiv paper 2511.14712"></a>
+  <a href="https://github.com/WillWu111/FreeSwim/stargazers"><img src="https://img.shields.io/github/stars/WillWu111/FreeSwim?style=flat&amp;logo=github&amp;label=Stars" alt="GitHub stars"></a>
+</p>
 
 <!-- Teaser 放在比较靠前的位置 -->
 ![Teaser – Ultra-High-Resolution Results](assets/teaser.jpg)
